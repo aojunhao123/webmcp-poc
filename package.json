@@ -1,0 +1,19 @@
+{
+  "name": "webmcp-poc",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc6 --noEmit",
+    "test": "node --test server/*.test.ts",
+    "verify:ui": "node scripts/verify-ui.ts",
+    "verify:tools": "node scripts/verify-tools.ts"
+  },
+  "devDependencies": {
+    "@playwright/mcp": "0.0.83",
+    "@types/node": "^24.0.0",
+    "playwright-core": "^1.55.0",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "vite": "^8.0.16"
+  }
+}

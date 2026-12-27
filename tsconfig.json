@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2024","DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "types": ["node", "vite/client"],
+    "paths": {
+      "antd": ["../antd-webmcp/components/index.ts"],
+      "antd/es/*": ["../antd-webmcp/components/*"],
+      "antd/locale/*": ["../antd-webmcp/components/locale/*"],
+      "react": ["../antd-webmcp/node_modules/@types/react"],
+      "react/*": ["../antd-webmcp/node_modules/@types/react/*"],
+      "react-dom/*": ["../antd-webmcp/node_modules/@types/react-dom/*"],
+      "dayjs": ["../antd-webmcp/node_modules/dayjs"],
+      "dayjs/*": ["../antd-webmcp/node_modules/dayjs/*"],
+      "@ant-design/icons": ["../antd-webmcp/node_modules/@ant-design/icons"]
+    }
+  },
+  "include": [
+    "src",
+    "webmcp",
+    "scripts",
+    "server",
+    "shared",
+    "vite.config.ts",
+    "../antd-webmcp/typings/cssType.d.ts"
+  ]
+}
